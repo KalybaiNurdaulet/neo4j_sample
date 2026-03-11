@@ -11,16 +11,16 @@ This project visualizes the dependency graph of a student portal and calculates 
 
 ## Stability Metrics Table
 
-Результаты анализа стабильности:
-| Component           || Fan-in (Ca)  || Fan-out (Ce)  || Instability (I)  ||
-| :---                || :--:         || :--:          || :--:             ||
-| Shared Library      || 4            || 0             || 0.000            ||
-| Student Service     || 2            || 1             || 0.333            ||
-| Course Service      || 2            || 1             || 0.333            ||
-| Auth Service        || 1            || 1             || 0.500            ||
-| Enrollment Service  || 2            || 3             || 0.600            ||
-| API Gateway         || 0            || 4             || 1.000            ||
-| Payment Service     || 0            || 1             || 1.000            ||
+Результаты анализа стабильности: \n
+| Component           || Fan-in (Ca)  || Fan-out (Ce)  || Instability (I)  ||\n
+| :---                || :--:         || :--:          || :--:             ||\n
+| Shared Library      || 4            || 0             || 0.000            ||\n
+| Student Service     || 2            || 1             || 0.333            ||\n
+| Course Service      || 2            || 1             || 0.333            ||\n
+| Auth Service        || 1            || 1             || 0.500            ||\n
+| Enrollment Service  || 2            || 3             || 0.600            ||\n
+| API Gateway         || 0            || 4             || 1.000            ||\n
+| Payment Service     || 0            || 1             || 1.000            ||\n
 
 ## How to run
 1. Start Neo4j: `docker-compose up -d`
